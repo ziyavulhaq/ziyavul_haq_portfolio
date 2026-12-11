@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N. Ziyavul Haq | Software &amp; Full Stack Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of N. Ziyavul Haq — Aspiring Software Developer & Full Stack Developer. B.Tech CSBS at Thiagarajar College of Engineering."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Top scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle desktop cursor spotlight -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Ambient animated background -->
+  <div class="bg-effects" aria-hidden="true">
+    <canvas id="particleCanvas"></canvas>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="N. Ziyavul Haq Home">
+        <span class="brand-mark">&lt;ZH /&gt;</span>
+        <span class="brand-text">N. Ziyavul Haq</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="themeToggle"
+          class="icon-btn"
+          aria-label="Toggle color theme"
+          title="Switch Dark / Light theme"
+        >
+          <span class="theme-icon" id="themeIcon">Light</span>
+        </button>
+        <button type="button" id="printResumeBtn" class="btn btn-sm btn-outline">
+          Print / PDF
+        </button>
+        <button
+          type="button"
+          id="mobileMenuBtn"
+          class="hamburger-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>B.Tech CSBS (2024–2028) &bull; Madurai, Tamil Nadu, India</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Hi, I&rsquo;m <span class="gradient-text">N. Ziyavul Haq</span>
+          </h1>
+
+          <p class="hero-role reveal">
+            <span class="role-prefix">&gt;_</span>
+            <span id="typedRole" class="typed-role">Aspiring Software Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-summary reveal">
+            Computer Science and Business Systems undergraduate at Thiagarajar College of
+            Engineering passionate about software development, problem-solving, full-stack web
+            engineering, and AI integration. Focused on building practical applications and
+            continuously learning modern technologies.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary magnetic-btn">Explore Projects</a>
+            <a href="#contact" class="btn btn-ghost magnetic-btn">Get in Touch</a>
+          </div>
+
+          <div class="hero-socials reveal" aria-label="Quick contact links">
+            <a href="mailto:your.email@example.com" class="social-chip">[Your Email]</a>
+            <a
+              href="https://github.com/ziyavulhaq"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >GitHub</a>
+            <a
+              href="https://www.linkedin.com/in/ziyavulhaq36/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+            >LinkedIn</a>
+          </div>
+        </div>
+
+        <!-- Interactive Developer Profile Card -->
+        <aside class="hero-card-wrap reveal">
+          <div class="glass-card profile-card tilt-card">
+            <div class="card-header-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="card-filename">developer.profile.json</span>
+            </div>
+
+            <div class="code-preview">
+              <pre><code><span class="c-key">"name"</span>: <span class="c-str">"N. Ziyavul Haq"</span>,
+<span class="c-key">"degree"</span>: <span class="c-str">"B.Tech CSBS"</span>,
+<span class="c-key">"college"</span>: <span class="c-str">"Thiagarajar College of Engineering"</span>,
+<span class="c-key">"focus"</span>: [<span class="c-str">"Full Stack"</span>, <span class="c-str">"AI / RAG"</span>, <span class="c-str">"DSA"</span>],
+<span class="c-key">"location"</span>: <span class="c-str">"Madurai, India"</span></code></pre>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-box">
+                <span class="stat-value" data-target="8.85" data-decimals="2">8.85</span>
+                <span class="stat-label">CGPA (2024–2028)</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value" data-target="3" data-suffix="rd">3rd</span>
+                <span class="stat-label">IITM BIMSTEC Hackathon</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value" data-target="2" data-suffix="+">2+</span>
+                <span class="stat-label">Tech Internships</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-value" data-target="3" data-suffix="">3</span>
+                <span class="stat-label">Core Projects</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About & Education Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01. Background</span>
+          <h2 class="section-title">About &amp; Education</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <h3>Professional Summary</h3>
+            <p>
+              I am an aspiring software developer and full-stack developer pursuing my B.Tech in
+              Computer Science and Business Systems at Thiagarajar College of Engineering
+              (2024–2028). I enjoy solving algorithmic problems, developing full-stack web
+              applications, and integrating AI capabilities such as RAG and machine learning into
+              real-world solutions.
+            </p>
+            <div class="strengths-list">
+              <div class="strength-item">
+                <span class="strength-bullet" aria-hidden="true">&#10022;</span>
+                <span>Strong interest in Data Structures and Algorithms.</span>
+              </div>
+              <div class="strength-item">
+                <span class="strength-bullet" aria-hidden="true">&#10022;</span>
+                <span>Interested in AI-powered applications and cloud technologies.</span>
+              </div>
+              <div class="strength-item">
+                <span class="strength-bullet" aria-hidden="true">&#10022;</span>
+                <span>Good communication, teamwork, and problem-solving skills.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card education-card tilt-card reveal">
+            <div class="edu-badge">2024 – 2028</div>
+            <h3>B.Tech – Computer Science and Business Systems (CSBS)</h3>
+            <p class="edu-college">Thiagarajar College of Engineering</p>
+            <p class="edu-location">Madurai, Tamil Nadu, India</p>
+            <div class="edu-metric">
+              <span class="metric-label">Current CGPA</span>
+              <span class="metric-score">8.85 / 10</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02. Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+        </div>
+
+        <div class="skill-filters reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            All
+          </button>
+          <button type="button" class="filter-btn" data-filter="languages" role="tab" aria-selected="false">
+            Languages
+          </button>
+          <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">
+            Frontend
+          </button>
+          <button type="button" class="filter-btn" data-filter="backend-db" role="tab" aria-selected="false">
+            Backend &amp; Database
+          </button>
+          <button type="button" class="filter-btn" data-filter="tools-concepts" role="tab" aria-selected="false">
+            Tools &amp; Concepts
+          </button>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-card reveal" data-category="languages">
+            <h3>Programming Languages</h3>
+            <div class="pill-group">
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal" data-category="frontend">
+            <h3>Frontend</h3>
+            <div class="pill-group">
+              <span class="tech-pill">HTML</span>
+              <span class="tech-pill">CSS</span>
+              <span class="tech-pill">Bootstrap</span>
+              <span class="tech-pill">React</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal" data-category="backend-db">
+            <h3>Backend</h3>
+            <div class="pill-group">
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Express.js</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal" data-category="backend-db">
+            <h3>Database</h3>
+            <div class="pill-group">
+              <span class="tech-pill">MongoDB</span>
+              <span class="tech-pill">MySQL</span>
+              <span class="tech-pill">Supabase</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal" data-category="tools-concepts">
+            <h3>Tools</h3>
+            <div class="pill-group">
+              <span class="tech-pill">Git</span>
+              <span class="tech-pill">GitHub</span>
+              <span class="tech-pill">VS Code</span>
+              <span class="tech-pill">Vercel</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal" data-category="tools-concepts">
+            <h3>Concepts</h3>
+            <div class="pill-group">
+              <span class="tech-pill">DSA</span>
+              <span class="tech-pill">OOP</span>
+              <span class="tech-pill">DBMS</span>
+              <span class="tech-pill">Operating Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Internship Experience Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03. Journey</span>
+          <h2 class="section-title">Internship Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="glass-card timeline-card tilt-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Tarcin Robotics LLP</h3>
+                  <p class="timeline-role">Full Stack Development Intern</p>
+                </div>
+                <span class="badge-tag">Full Stack</span>
+              </div>
+              <ul class="detail-list">
+                <li>Gained practical experience in full-stack development.</li>
+                <li>Worked on web application development.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="glass-card timeline-card tilt-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Marlion Technology</h3>
+                  <p class="timeline-role">Internship</p>
+                </div>
+                <span class="badge-tag">AI &amp; Web Dev</span>
+              </div>
+              <ul class="detail-list">
+                <li>Learned AI tools and basic web development.</li>
+                <li>Worked with Vercel, v0.dev, and Supabase.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04. Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project A -->
+          <article class="glass-card project-card tilt-card reveal" data-project="invoice">
+            <div class="project-top">
+              <span class="project-index">01</span>
+              <span class="badge-tag">Full Stack &bull; OCR</span>
+            </div>
+            <h3>Invoice Marketplace</h3>
+            <p class="project-desc">
+              Developed a MERN-stack invoice marketplace connecting businesses, investors, and
+              buyers with OCR-based invoice extraction and secure management.
+            </p>
+            <div class="pill-group compact-pills">
+              <span class="tech-pill">MongoDB</span>
+              <span class="tech-pill">Express.js</span>
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Tesseract.js</span>
+            </div>
+            <button type="button" class="project-more-btn" data-project-id="invoice">
+              View Project Highlights &rarr;
+            </button>
+          </article>
+
+          <!-- Project B -->
+          <article class="glass-card project-card featured-highlight tilt-card reveal" data-project="roadsafety">
+            <div class="project-top">
+              <span class="project-index">02</span>
+              <span class="badge-tag badge-award">3rd Place &bull; IIT Madras</span>
+            </div>
+            <h3>AI Road Safety Chatbot</h3>
+            <p class="project-desc">
+              AI-powered road safety chatbot using RAG, web search, and LLM-based response
+              evaluation with SOS and document vault features.
+            </p>
+            <div class="pill-group compact-pills">
+              <span class="tech-pill">RAG</span>
+              <span class="tech-pill">LLM Evaluation</span>
+              <span class="tech-pill">Web Search</span>
+              <span class="tech-pill">SOS &amp; Vault</span>
+            </div>
+            <button type="button" class="project-more-btn" data-project-id="roadsafety">
+              View Project Highlights &rarr;
+            </button>
+          </article>
+
+          <!-- Project C -->
+          <article class="glass-card project-card tilt-card reveal" data-project="fruitscanner">
+            <div class="project-top">
+              <span class="project-index">03</span>
+              <span class="badge-tag">Machine Learning</span>
+            </div>
+            <h3>FruitScanner</h3>
+            <p class="project-desc">
+              Developed an AI-based fruit freshness detection system combining image classification
+              and acoustic analysis using machine learning.
+            </p>
+            <div class="pill-group compact-pills">
+              <span class="tech-pill">Machine Learning</span>
+              <span class="tech-pill">Image Classification</span>
+              <span class="tech-pill">Acoustic Analysis</span>
+            </div>
+            <button type="button" class="project-more-btn" data-project-id="fruitscanner">
+              View Project Highlights &rarr;
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Achievements Section -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05. Recognition</span>
+          <h2 class="section-title">Achievements</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="glass-card achievement-banner reveal">
+            <div class="award-ribbon">Hackathon Winner</div>
+            <h3>3rd Place – IIT Madras BIMSTEC AI Road Safety Hackathon</h3>
+            <p>
+              Recognized at IIT Madras for building the AI Road Safety Chatbot featuring RAG,
+              LLM response evaluation, web search integration, SOS, and document vault features.
+            </p>
+            <div class="prize-chip">Prize Money: &#8377;20,000</div>
+          </div>
+
+          <div class="glass-card achievement-card reveal">
+            <div class="award-ribbon secondary-ribbon">Industry Experience</div>
+            <h3>Completed Technical Internships</h3>
+            <p>
+              Completed hands-on internships in AI tooling and full-stack web application
+              development at Marlion Technology and Tarcin Robotics LLP.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="glass-card contact-wrapper reveal">
+          <div class="section-header center-header">
+            <span class="section-tag">06. Connect</span>
+            <h2 class="section-title">Let&rsquo;s Work Together</h2>
+            <p class="contact-subtitle">
+              Open to software engineering, full-stack development, and AI application
+              opportunities. Based in Madurai, Tamil Nadu, India.
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <a href="mailto:your.email@example.com" class="contact-card">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">[Your Email]</span>
+            </a>
+
+            <a href="tel:+910000000000" class="contact-card">
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">[Your Phone]</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/ziyavulhaq36/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card"
+            >
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/ziyavulhaq36</span>
+            </a>
+
+            <a
+              href="https://github.com/ziyavulhaq"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card"
+            >
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/ziyavulhaq</span>
+            </a>
+
+            <a
+              href="https://your-portfolio.example.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card"
+            >
+              <span class="contact-label">Portfolio</span>
+              <span class="contact-value">[Your Portfolio URL]</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>N. Ziyavul Haq &bull; Madurai, Tamil Nadu, India</p>
+      <a href="#hero" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog glass-card">
+      <div class="modal-header">
+        <div>
+          <span class="badge-tag" id="modalBadge">Project</span>
+          <h3 id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" id="closeModalBtn" class="icon-btn" aria-label="Close modal">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body">
+        <ul class="detail-list" id="modalBullets"></ul>
+        <div class="pill-group" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
